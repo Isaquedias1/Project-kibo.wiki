@@ -1,6 +1,7 @@
 Welcome to the Project-kibo wiki!
 
 Sumário
+
 [1. Informações Gerais](https://github.com/alinefbrito/gdd-template/wiki/1.-Informa%C3%A7%C3%B5es-Gerais)
 
 [1. Informações Gerais](https://github.com/alinefbrito/gdd-template/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#1-informa%C3%A7%C3%B5es-gerais)
