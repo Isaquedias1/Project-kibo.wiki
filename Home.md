@@ -1,5 +1,3 @@
-Welcome to the Project-kibo wiki!
-
 Sumário
 
 [1. Informações Gerais](https://github.com/Isaquedias1/Project-kibo/wiki/1.-Informa%C3%A7%C3%B5es-gerais)
