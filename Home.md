@@ -1,4 +1,4 @@
-(Nome do jogo)
+## (Nome do jogo)
 
 Esse projeto está sendo desenvolvido pela Gvines como trabalho de conclusão de curso, seus membros são:
 
