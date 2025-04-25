@@ -2,17 +2,16 @@
 
 Esse projeto está sendo desenvolvido pela Gvines como trabalho de conclusão de curso, seus membros são:
 
-Enzo Luciano da Silva
+- Enzo Luciano da Silva
+- Gabriel Barbosa Soares
 
-Gabriel Barbosa Soares
+- Isaque Dias
 
-Isaque Dias
+- Nicollas Lemes de Matos
 
-Nicollas Lemes de Matos
+- Sabrina Caetano Nascimento 
 
-Sabrina Caetano Nascimento 
-
-Vitória Colussi dos Santos
+- Vitória Colussi dos Santos
 
 Sumário
 
