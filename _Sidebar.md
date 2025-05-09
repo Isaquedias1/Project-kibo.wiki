@@ -1,3 +1,5 @@
+[Home]([1. Informações Gerais](https://github.com/Isaquedias1/Project-kibo/wiki/1.-Informa%C3%A7%C3%B5es-gerais))
+
 [1. Informações Gerais](https://github.com/Isaquedias1/Project-kibo/wiki/1.-Informa%C3%A7%C3%B5es-gerais)
 
 - [1.1. Título do Jogo](https://github.com/Isaquedias1/Project-kibo/wiki/1.-Informa%C3%A7%C3%B5es-gerais#11-t%C3%ADtulo-do-jogo)
