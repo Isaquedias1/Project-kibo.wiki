@@ -1,4 +1,4 @@
-## (Nome do jogo)
+## Odisseia solar
 
 Esse projeto está sendo desenvolvido pela Gvines como trabalho de conclusão de curso, seus membros são:
 
