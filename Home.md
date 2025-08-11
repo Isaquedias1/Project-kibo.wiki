@@ -11,8 +11,6 @@ Esse projeto está sendo desenvolvido pela Gvines como trabalho de conclusão de
 
 - Sabrina Caetano Nascimento 
 
-- Vitória Colussi dos Santos
-
 Sumário
 
 [1. Informações Gerais](https://github.com/Isaquedias1/Project-kibo/wiki/1.-Informa%C3%A7%C3%B5es-gerais)
